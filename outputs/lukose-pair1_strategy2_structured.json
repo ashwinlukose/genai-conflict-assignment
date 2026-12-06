@@ -3,8 +3,8 @@
   "strategy": "strategy2_structured",
   "model": "llama3",
   "prediction": {
-    "conflicting_claim": "The optimal topic count for stable trends in position sensitivity and lost in the middle effects in RAG systems",
-    "conflict_type": "Methodological disagreement",
-    "explanation": "Papers A and B both investigate the impact of topic sampling on position-based effects in RAG systems. However, they differ in their approach to identifying the optimal topic count. Paper A presents a practical calibration procedure based on repeated subset sampling across multiple topic budgets, whereas Paper B does not provide a specific method for determining the optimal topic count. This methodological disagreement leads to differences in the results and conclusions drawn by the two papers."
+    "conflicting_claim": "Language models do not robustly make use of information in long input contexts, with performance degrading significantly when relevant information occurs in the middle of long contexts.",
+    "conflict_type": "Replication failure",
+    "explanation": "Paper A claims that language models do not robustly use information in long input contexts, with performance degrading when relevant information occurs in the middle. Paper B, however, presents a systematic reproducibility study that revisits these claims and examines how they evolve with contemporary LLMs. Paper B shows that topic sampling is a major source of variance and provides a practical calibration procedure to identify topic counts yielding stable trends. The disagreement between the two papers comes from a replication failure, as Paper B's findings contradict Paper A's claims. The difference in methodology, specifically the use of topic sampling and calibration procedure, explains the discrepancy between the two papers."
   }
 }

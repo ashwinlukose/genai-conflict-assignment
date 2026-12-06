@@ -3,8 +3,8 @@
   "strategy": "strategy1_zeroshot",
   "model": "llama3",
   "prediction": {
-    "conflicting_claim": "The extent to which conclusions drawn from idealized setups transfer to real-world RAG pipelines",
-    "conflict_type": "Replication failure",
-    "explanation": "Papers A and B both present systematic reproducibility studies on the effects of document position and context size in RAG systems. However, Paper A's results demonstrate that conclusions drawn from idealized setups do not always transfer to real-world RAG pipelines, while Paper B does not explicitly address this issue. This discrepancy suggests that Paper B may not have adequately replicated the findings of Paper A, leading to a conflict in their conclusions."
+    "conflicting_claim": "The optimal position of relevant information in long input contexts for language models",
+    "conflict_type": "Methodological disagreement",
+    "explanation": "Paper A claims that language models do not robustly make use of information in long input contexts, with performance degrading significantly when relevant information occurs in the middle of long contexts. Paper B, on the other hand, presents a systematic reproducibility study that revisits these claims and examines how they evolve with contemporary LLMs. Paper B suggests that topic sampling is a major source of variance and that conclusions drawn from idealized setups do not always transfer to real-world RAG pipelines. The disagreement lies in the methodology used to analyze the performance of language models on long input contexts, with Paper A focusing on the performance of language models and Paper B focusing on the reproducibility of the results and the interaction between retrieval order, context size, and model choice."
   }
 }
