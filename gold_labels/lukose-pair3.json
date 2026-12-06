@@ -1,0 +1,21 @@
+{
+  "pair_id": "lukose-pair3",
+  "domain": "Large Language Models / Inference-Time Reasoning (Chain-of-Thought Prompting)",
+  "paper_a": {
+    "title": "Chain-of-thought prompting elicits reasoning in large language models",
+    "authors": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, Denny Zhou",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2201.11903"
+  },
+  "paper_b": {
+    "title": "Mind Your Step (by Step): Chain-of-Thought can Reduce Performance on Tasks where Thinking Makes Humans Worse",
+    "authors": "Ryan Liu, Jiayi Geng, Addison J. Wu, Ilia Sucholutsky, Tania Lombrozo, Thomas L. Griffiths",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2410.21333"
+  },
+  "conflicting_claim": "Whether chain-of-thought (CoT) prompting generally improves performance in large-scale models, or systematically degrades performance on tasks where verbal deliberation impairs human performance.",
+  "conflict_type": "definition / scope mismatch",
+  "evidence_a": "Section 1 (Figure 2) and Appendix Table 2 show CoT prompting outperforms standard prompting on GSM8K (PaLM 540B: 56.9% vs. 17.9%; GPT-3 175B: 46.9% vs. 15.6%; Codex: 63.1% vs. 19.7%). Sections 4–5 (Figures 7–8) and Appendix Tables 6–7 show gains across commonsense (CSQA, StrategyQA, Date, Sports, SayCan) and symbolic reasoning (Last Letter Concatenation, Coin Flip), with Appendix A.1 noting CoT hurts performance primarily in models smaller than 10B parameters.",
+  "evidence_b": "Section 4.1 (Table 1) shows CoT reduces accuracy on artificial grammar learning across most large models (e.g., o1-preview -36.30% vs. GPT-4o zero-shot on a subset, p < 0.0001; GPT-4o -23.10%, p < 0.0001; Llama 3.1 70B -8.80%, p < 0.0001). Section 4.2 (Table 2) shows CoT reduces facial recognition accuracy across all six LMMs (e.g., Claude 3 Opus -14.40%, GPT-4o -12.80%). Section 4.3 (Table 3, Figure 2) shows CoT increases rounds to learn exception-containing vehicle classes (GPT-4o: 2.9 to 12.5 rounds, p < 0.0001; stagnating at ~80% accuracy).",
+  "explanation": "Paper A demonstrates that chain-of-thought prompting substantially improves large language model performance on multi-step arithmetic, commonsense, and symbolic reasoning benchmarks once models reach sufficient scale, noting degradation primarily below 10B parameters. Paper B shows that even frontier large language and multimodal models suffer significant accuracy drops and slower learning with CoT on cognitive-psychology tasks where verbal thinking impairs humans, including implicit statistical learning, facial recognition, and classification with exceptions. The disagreement reflects a task-scope mismatch: explicit step-by-step verbalization aids decomposable symbolic and math problems, but causes overgeneralization or verbal overshadowing on tasks requiring implicit pattern recognition, perceptual matching, or exception tracking."
+}

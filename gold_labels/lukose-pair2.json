@@ -1,0 +1,21 @@
+{
+  "pair_id": "lukose-pair2",
+  "domain": "Long-Term Time Series Forecasting (LTSF) / Deep Learning",
+  "paper_a": {
+    "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+    "authors": "Haixu Wu, Jiehui Xu, Jianmin Wang, Mingsheng Long",
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2106.13008"
+  },
+  "paper_b": {
+    "title": "Are Transformers Effective for Time Series Forecasting?",
+    "authors": "Ailing Zeng, Muxi Chen, Lei Zhang, Qiang Xu",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2205.13504"
+  },
+  "conflicting_claim": "Whether Transformer-based architectures with decomposition and Auto-Correlation (Autoformer) are effective and state-of-the-art for long-term time series forecasting compared to simple linear models.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Abstract, Section 3.1-3.2, Figure 2-3, Table 2, Appendix A Table 5: Claims Autoformer's progressive series decomposition and O(L log L) Auto-Correlation achieve SOTA accuracy with a 38% relative improvement across six benchmarks (Electricity, Exchange, Traffic, Weather, ILI, ETT) and a 60% average MSE reduction over prior SOTA on the four ETT datasets.",
+  "evidence_b": "Abstract, Section 1, Section 5.1, Table 1-2, Table 5, Table 8, Figure 4, Appendix C.1 Table 9, Appendix C.2 Figure 6: Shows simple one-layer linear models (Linear, DLinear, NLinear) outperform Autoformer and other Transformers across all nine benchmarks in MSE/MAE (by 0.80%-47.86% in Table 2), while Autoformer fails to benefit from longer look-back windows (Figure 4, Figure 6), loses temporal order under input shuffling (Table 5: 0.09% drop on ETTh1), and incurs higher practical latency (164.1ms vs 0.4ms for DLinear) and memory (7607MiB vs 687MiB) in Table 8.",
+  "explanation": "Paper A introduces Autoformer, combining progressive moving-average decomposition with an FFT-based Auto-Correlation mechanism, and reports state-of-the-art long-term forecasting accuracy over prior Transformer and non-Transformer baselines. Paper B demonstrates that when evaluated under a direct multi-step (DMS) forecasting setup—rather than comparing DMS Transformers against iterated multi-step (IMS) baselines—simple one-layer linear models (LTSF-Linear, DLinear, and NLinear) outperform Autoformer across all nine benchmarks. Paper B attributes this discrepancy to Transformers' inability to preserve temporal order, failure to leverage longer look-back windows, and overparameterization on datasets dominated by trend and periodicity, while also showing Autoformer's practical GPU inference latency and memory exceed those of both linear models and a vanilla DMS Transformer."
+}
