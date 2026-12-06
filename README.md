@@ -40,13 +40,13 @@ This repository implements and evaluates LLM-based prompting strategies for dete
 
 ## Dataset & Paper Pairs
 
-Each file in `inputs/` contains a `pair_id`, titles, and extracted text for two papers (`paper_a_title`, `paper_a_text`, `paper_b_title`, `paper_b_text`), paired with a corresponding reference annotation in `gold_labels/`:
+Each file in `inputs/` contains a `pair_id`, titles, and extracted text for two papers (`paper_a_title`, `paper_a_text`, `paper_b_title`, `paper_b_text`), with matching reference annotations stored separately in `gold_labels/`:
 
-| Pair ID        | Paper A                                                                                         | Paper B                                                                                                        | Gold Conflict Type            |
-| :------------- | :---------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------- | :---------------------------- |
-| `lukose-pair1` | _Lost in the Middle: How Language Models Use Long Contexts_                                     | _Lost in the Evidence? Reproducing Document Position and Context Size Effects in RAG_                          | `replication_failure`         |
-| `lukose-pair2` | _Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting_ | _Are Transformers Effective for Time Series Forecasting?_                                                      | `contradictory_results`       |
-| `lukose-pair3` | _Chain-of-Thought Prompting Elicits Reasoning in Large Language Models_                         | _Mind Your Step (by Step): Chain-of-Thought can Reduce Performance on Tasks where Thinking Makes Humans Worse_ | `definition / scope mismatch` |
+| Pair ID        | Paper A                                                                                         | Paper B                                                                                                        |
+| :------------- | :---------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------- |
+| `lukose-pair1` | _Lost in the Middle: How Language Models Use Long Contexts_                                     | _Lost in the Evidence? Reproducing Document Position and Context Size Effects in RAG_                          |
+| `lukose-pair2` | _Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting_ | _Are Transformers Effective for Time Series Forecasting?_                                                      |
+| `lukose-pair3` | _Chain-of-Thought Prompting Elicits Reasoning in Large Language Models_                         | _Mind Your Step (by Step): Chain-of-Thought can Reduce Performance on Tasks where Thinking Makes Humans Worse_ |
 
 ---
 
